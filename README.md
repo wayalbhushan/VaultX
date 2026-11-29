@@ -1,5 +1,5 @@
 # VaultX - Full-Stack Secrets Manager
-
+new version
 VaultX is a secure, full-stack secrets manager application built with the MERN stack. It allows users to securely store, manage, and retrieve sensitive data like passwords, API keys, and private notes, with an emphasis on enterprise-grade security and a modern, developer-focused UI.
 
 This repository contains the complete source code for both the frontend client and the backend server.
